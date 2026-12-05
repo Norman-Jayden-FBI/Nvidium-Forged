@@ -1,6 +1,6 @@
-# Nvidium (Forge 1.19.2 Port)
+# Nvidium
 
-An unofficial **Minecraft 1.19.2 Forge** port of [Nvidium](https://github.com/MCRcortex/nvidium) (originally created by **Cortex** for Fabric/Sodium), adapted to work with **Embeddium**
+An unofficial port of [Nvidium](https://github.com/MCRcortex/nvidium) (originally created by **Cortex** for Fabric/Sodium), adapted to work with **Embeddium**
 
 Nvidium replaces terrain rendering with an NVIDIA Mesh Shaders pipeline, drastically improving performance and allowing extended render distances on compatible GPUs.
 
