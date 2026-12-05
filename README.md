@@ -6,7 +6,6 @@ Nvidium replaces terrain rendering with an NVIDIA Mesh Shaders pipeline, drastic
 
 ## Requirements
 
-- **Minecraft:** `1.19.2`
 - **Minecraft Forge:** `43.2.0+` (tested on `43.4.0` / `43.5.2`)
 - **Embeddium:** `0.3.18.1+mc1.19.2` (or compatible `0.3.x` release for 1.19.2)
 - **GPU:** NVIDIA Turing (GTX 16xx / RTX 20xx) or newer with OpenGL Mesh Shader support
